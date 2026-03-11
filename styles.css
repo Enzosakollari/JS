@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#0f766e,#2563eb);
+    padding: 24px 10px;
+}
+/* stilim per te gjithe divin headerin imazhin dhe elementet e tjera
+qe do shtohen */
+.todo-app{
+    width: 100%;
+    max-width: 540px;
+    background: #ffffff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 16px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.22);
+}
+/* stilim per headerin */
+.todo-app h2{
+    color: #0f2a44;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    letter-spacing: 0.4px;
+}
+/* scaling per imazhin pasi ishte shume i madh */
+.todo-app h2 img{
+    width: 90px;
+    margin-left: 10px;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edf7f6;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #cce6e3;
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 15px;
+}
+
+button{
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: #0d9488;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover{
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+}
+
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    border-radius: 10px;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+ul li:hover{
+    background: #eef4ff;
+    transform: translateX(2px);
+}
+
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(photos/radio.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+}
+ul li.checked{
+color: #64748b;
+text-decoration: line-through;
+}
+
+ul li.checked::before{
+    background-image: url(photos/checked.png);
+
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #64748b;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+ul li span:hover{
+    background: #dbeafe;
+    color: #0f172a;
+}
